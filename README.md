@@ -293,10 +293,8 @@ The Stacking Regressor uses:
 
 # 📊 Target Transformation
 
-Because house prices are highly skewed, the target variable was log-transformed before training:
+Because house prices are highly skewed, the target variable was log-transformed before training
 
-```python
-y_log = np.log(y)
 
 📈 Model Performance
 
